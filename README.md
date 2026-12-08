@@ -129,3 +129,6 @@ MIT © [Arun Kumar](https://github.com/arundidauli)
 ---
 
 <p align="center">Built with ❤️ by <a href="https://github.com/arundidauli">Arun Kumar</a></p>
+
+---
+**Author & Keywords:** Arun Kumar (`aruninf`) · `arunandroid` · `androidarun` · `arun android` · `arundidauli` · `android arun` · `arun kumar`
